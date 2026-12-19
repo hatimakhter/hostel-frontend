@@ -12,7 +12,7 @@
 
 <br />
 
-<img src="./public/screenshots/hero.jpg" alt="HostelHub Hero Banner" width="100%" style="border-radius: 12px;" />
+<img src="public/hero.png" alt="HostelHub Hero Banner" width="100%" />
 
 </div>
 
@@ -35,25 +35,29 @@
 ### 1. Public Campus Portal (`/`)
 | Hero Section & Key Highlights | Academic Year Room Tiers |
 | :---: | :---: |
-| <img src="./public/screenshots/hero.jpg" alt="Hero Section" width="420" /> | <img src="./public/screenshots/room-tiers.jpg" alt="Room Tiers" width="420" /> |
+| <img src="public/hero.png" alt="Hero Section" width="420" /> | <img src="public/room-tiers.png" alt="Room Tiers" width="420" /> |
 
 | Mess & Weekly Rotating Menu | Essential Hostel Facilities |
 | :---: | :---: |
-| <img src="./public/screenshots/mess-menu.png" alt="Mess Menu" width="420" /> | <img src="./public/screenshots/facilities.png" alt="Facilities" width="420" /> |
+| <img src="public/mess-menu.png" alt="Mess Menu" width="420" /> | <img src="public/facilities.png" alt="Facilities" width="420" /> |
 
 | Hostel Guidelines & Safety Rules |
 | :---: |
-| <img src="./public/screenshots/guidelines.jpg" alt="Hostel Guidelines" width="600" /> |
+| <img src="public/guidelines.png" alt="Hostel Guidelines" width="600" /> |
 
 ### 2. Unified Authentication Portal (`/auth`)
 | Role-Based Login (Student / Warden / Admin) | Student Self-Registration |
 | :---: | :---: |
-| <img src="./public/screenshots/login.jpg" alt="Auth Login" width="420" /> | <img src="./public/screenshots/register.jpg" alt="Student Registration" width="420" /> |
+| <img src="public/login.png" alt="Auth Login" width="420" /> | <img src="public/register.png" alt="Student Registration" width="420" /> |
 
 ### 3. Role-Based Dashboards
-| Student Dashboard (`/student`) | Warden Command Desk (`/warden`) | Admin Control Center (`/admin`) |
-| :---: | :---: | :---: |
-| <img src="./public/screenshots/student-dashboard.jpg" alt="Student Dashboard" width="280" /> | <img src="./public/screenshots/warden-dashboard.jpg" alt="Warden Dashboard" width="280" /> | <img src="./public/screenshots/admin-dashboard.jpg" alt="Admin Dashboard" width="280" /> |
+| Student Dashboard (`/student`) | Warden Command Desk (`/warden`) |
+| :---: | :---: |
+| <img src="public/student-dashboard.png" alt="Student Dashboard" width="420" /> | <img src="public/warden-dashboard.png" alt="Warden Dashboard" width="420" /> |
+
+| Admin Control Center (`/admin`) | Admin Control Center (View 2) |
+| :---: | :---: |
+| <img src="public/admin-dashboard.png" alt="Admin Dashboard" width="420" /> | <img src="public/admin-dashboard2.png" alt="Admin Dashboard 2" width="420" /> |
 
 ---
 
@@ -61,15 +65,15 @@
 
 | Illuminated Campus Night View | Main Residential Wing |
 | :---: | :---: |
-| <img src="./public/campus_night.png" alt="Campus Night View" width="420" /> | <img src="./public/hostel_front.png" alt="Hostel Front View" width="420" /> |
+| <img src="public/campus_night.png" alt="Campus Night View" width="420" /> | <img src="public/hostel_front.png" alt="Hostel Front View" width="420" /> |
 
 | Volleyball Court & Courtyard | Aerial Campus Overview |
 | :---: | :---: |
-| <img src="./public/hostel_court.png" alt="Volleyball Court" width="420" /> | <img src="./public/campus_aerial.png" alt="Aerial Campus View" width="420" /> |
+| <img src="public/hostel_court.png" alt="Volleyball Court" width="420" /> | <img src="public/campus_aerial.png" alt="Aerial Campus View" width="420" /> |
 
 | 1st & 2nd Year (3-Bed) | 3rd Year (2-Bed) | 4th Year (1-Bed) |
 | :---: | :---: | :---: |
-| <img src="./public/tirpleRoom.png" alt="Triple Occupancy Room" width="280" /> | <img src="./public/doubleRoom.png" alt="Double Occupancy Room" width="280" /> | <img src="./public/singleRoom.png" alt="Single Occupancy Room" width="280" /> |
+| <img src="public/tirpleRoom.png" alt="Triple Occupancy Room" width="280" /> | <img src="public/doubleRoom.png" alt="Double Occupancy Room" width="280" /> | <img src="public/singleRoom.png" alt="Single Occupancy Room" width="280" /> |
 
 ---
 
@@ -134,14 +138,24 @@
 ```text
 hostel-frontend/
 ├── public/
-│   ├── screenshots/              # Live website screenshots for README
+│   ├── admin-dashboard.png
+│   ├── admin-dashboard2.png
 │   ├── campus_aerial.png
 │   ├── campus_night.png
 │   ├── doubleRoom.png
+│   ├── facilities.png
+│   ├── guidelines.png
+│   ├── hero.png
 │   ├── hostel_court.png
 │   ├── hostel_front.png
+│   ├── login.png
+│   ├── mess-menu.png
+│   ├── register.png
+│   ├── room-tiers.png
 │   ├── singleRoom.png
-│   └── tirpleRoom.png
+│   ├── student-dashboard.png
+│   ├── tirpleRoom.png
+│   └── warden-dashboard.png
 ├── src/
 │   ├── api/
 │   │   └── axiosClient.js        # Axios instance with JWT interceptor
