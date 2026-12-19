@@ -1,6 +1,28 @@
 # HostelHub — Smart Hostel Management System (Frontend)
 
+<p align="center">
+  <img src="./public/campus_night.png" alt="HostelHub Campus Night View" width="100%" />
+</p>
+
 A modern, dark-themed residential hostel management portal built with **React**, **Vite**, **Tailwind CSS**, and **Framer Motion**. It connects seamlessly with the **Java Spring Boot + MySQL + HS512 JWT** backend (`localhost:8085`) to deliver merit-based room allotment, role-based dashboards, mess dining management, digital gate passes, and maintenance tracking.
+
+---
+
+## Campus & Room Previews
+
+### Campus Views
+| Illuminated Campus Night View | Main Residential Wing |
+| :---: | :---: |
+| <img src="./public/campus_night.png" alt="Campus Night View" width="420" /> | <img src="./public/hostel_front.png" alt="Hostel Front View" width="420" /> |
+
+| Volleyball Court & Courtyard | Aerial Campus Overview |
+| :---: | :---: |
+| <img src="./public/hostel_court.png" alt="Volleyball Court" width="420" /> | <img src="./public/campus_aerial.png" alt="Aerial Campus View" width="420" /> |
+
+### Room Tiers (Merit-Based Allotment)
+| 1st & 2nd Year (3-Bed Triple Suite) | 3rd Year (2-Bed Double Executive) | 4th Year (1-Bed Single Studio) |
+| :---: | :---: | :---: |
+| <img src="./public/tirpleRoom.png" alt="Triple Occupancy Room" width="280" /> | <img src="./public/doubleRoom.png" alt="Double Occupancy Room" width="280" /> | <img src="./public/singleRoom.png" alt="Single Occupancy Room" width="280" /> |
 
 ---
 
