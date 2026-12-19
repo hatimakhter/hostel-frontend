@@ -1,16 +1,42 @@
 # HostelHub — Smart Hostel Management System (Frontend)
 
 <p align="center">
-  <img src="./public/campus_night.png" alt="HostelHub Campus Night View" width="100%" />
+  <img src="./public/screenshots/hero.jpg" alt="HostelHub Hero Section" width="100%" />
 </p>
 
 A modern, dark-themed residential hostel management portal built with **React**, **Vite**, **Tailwind CSS**, and **Framer Motion**. It connects seamlessly with the **Java Spring Boot + MySQL + HS512 JWT** backend (`localhost:8085`) to deliver merit-based room allotment, role-based dashboards, mess dining management, digital gate passes, and maintenance tracking.
 
 ---
 
-## Campus & Room Previews
+## Live Application Screenshots
 
-### Campus Views
+### 1. Public Campus Portal (`/`)
+| Hero & Key Highlights | Academic Year Room Tiers |
+| :---: | :---: |
+| <img src="./public/screenshots/hero.jpg" alt="Hero Section" width="420" /> | <img src="./public/screenshots/room-tiers.jpg" alt="Room Tiers" width="420" /> |
+
+| Mess & Weekly Rotating Menu | Hostel Facilities Grid |
+| :---: | :---: |
+| <img src="./public/screenshots/mess-menu.png" alt="Mess Menu" width="420" /> | <img src="./public/screenshots/facilities.png" alt="Facilities" width="420" /> |
+
+| Hostel Guidelines & Safety Rules |
+| :---: |
+| <img src="./public/screenshots/guidelines.jpg" alt="Hostel Guidelines" width="600" /> |
+
+### 2. Authentication Portal (`/auth`)
+| Unified Role-Based Login | Student Self-Registration |
+| :---: | :---: |
+| <img src="./public/screenshots/login.jpg" alt="Auth Login" width="420" /> | <img src="./public/screenshots/register.jpg" alt="Student Registration" width="420" /> |
+
+### 3. Role-Based Dashboards
+| Student Dashboard (`/student`) | Warden Command Desk (`/warden`) | Admin Control Center (`/admin`) |
+| :---: | :---: | :---: |
+| <img src="./public/screenshots/student-dashboard.jpg" alt="Student Dashboard" width="280" /> | <img src="./public/screenshots/warden-dashboard.jpg" alt="Warden Dashboard" width="280" /> | <img src="./public/screenshots/admin-dashboard.jpg" alt="Admin Dashboard" width="280" /> |
+
+---
+
+## Campus & Room Interior Previews
+
 | Illuminated Campus Night View | Main Residential Wing |
 | :---: | :---: |
 | <img src="./public/campus_night.png" alt="Campus Night View" width="420" /> | <img src="./public/hostel_front.png" alt="Hostel Front View" width="420" /> |
@@ -19,17 +45,16 @@ A modern, dark-themed residential hostel management portal built with **React**,
 | :---: | :---: |
 | <img src="./public/hostel_court.png" alt="Volleyball Court" width="420" /> | <img src="./public/campus_aerial.png" alt="Aerial Campus View" width="420" /> |
 
-### Room Tiers (Merit-Based Allotment)
-| 1st & 2nd Year (3-Bed Triple Suite) | 3rd Year (2-Bed Double Executive) | 4th Year (1-Bed Single Studio) |
+| 1st & 2nd Year (3-Bed) | 3rd Year (2-Bed) | 4th Year (1-Bed) |
 | :---: | :---: | :---: |
-| <img src="./public/tirpleRoom.png" alt="Triple Occupancy Room" width="280" /> | <img src="./public/doubleRoom.png" alt="Double Occupancy Room" width="280" /> | <img src="./public/singleRoom.png" alt="Single Occupancy Room" width="280" /> |
+| <img src="./public/tirpleRoom.png" alt="Triple Room" width="280" /> | <img src="./public/doubleRoom.png" alt="Double Room" width="280" /> | <img src="./public/singleRoom.png" alt="Single Room" width="280" /> |
 
 ---
 
 ## Features
 
 ### 1. Public Campus Portal (`/`)
-- **Interactive Room Tier Showcase:** Switch between **1st & 2nd Year (3-Bed)**, **3rd Year (2-Bed)**, and **4th Year (1-Bed)** rooms with real room interior previews (`tirpleRoom.png`, `doubleRoom.png`, `singleRoom.png`) and click-to-zoom lightbox.
+- **Interactive Room Tier Showcase:** Switch between **1st & 2nd Year (3-Bed)**, **3rd Year (2-Bed)**, and **4th Year (1-Bed)** rooms with real room interior previews and click-to-zoom lightbox.
 - **Mess & Weekly Rotating Menu:** 4-meal daily schedule (Breakfast, Lunch, Evening Snacks, Dinner) and an interactive Monday–Sunday menu explorer.
 - **Campus Facilities & Rules:** 9 essential hostel amenities, safety/curfew guidelines, zoomable campus gallery, filterable notice board (`ALL`, `FRESH`, `URGENT`, `UPDATE`), FAQ accordion, and quick support query form.
 
@@ -45,7 +70,7 @@ A modern, dark-themed residential hostel management portal built with **React**,
 - **Maintenance & Room Requests:** Submit electrical, Wi-Fi, plumbing, furniture, or room swap requests and track live resolution status.
 - **Mess & Quality Feedback:** View daily dining timings and submit star ratings/reviews directly to the Warden.
 - **Digital Gate Pass:** Apply for home leave/night-out passes and track approval status.
-- **Digital Resident ID Pass:** Verified resident pass with QR icon, registration details, room allocation, and rank.
+- **Digital Resident ID Pass:** Verified resident pass with registration details, room allocation, and merit rank.
 
 ### 4. Warden Command Desk (`/warden`)
 - **KPI Summary Strip:** Live bed occupancy percentage, pending gate passes, open maintenance tickets, and average mess rating.
@@ -55,7 +80,7 @@ A modern, dark-themed residential hostel management portal built with **React**,
 - **Night Curfew Roll-Call:** Searchable resident directory to mark daily presence (`PRESENT`, `LEAVE`, `ABSENT`).
 - **Mess Supervision:** View live student food quality ratings and reviews.
 
-### 5. Admin Control Panel (`/admin`)
+### 5. Admin Control Center (`/admin`)
 - Manage hostel rooms, blocks, and bed capacities.
 - Trigger the **Rank-Based Merit Allotment Engine** with one click.
 - Manage users (create Warden accounts, activate/deactivate accounts), publish notices, and oversee complaints.
@@ -73,35 +98,15 @@ A modern, dark-themed residential hostel management portal built with **React**,
 
 ---
 
-## Project Structure
+## Getting Started
 
-```text
-hostel-frontend/
-├── public/
-│   ├── campus_aerial.png
-│   ├── campus_night.png
-│   ├── doubleRoom.png
-│   ├── hostel_court.png
-│   ├── hostel_front.png
-│   ├── singleRoom.png
-│   └── tirpleRoom.png
-├── src/
-│   ├── api/
-│   │   └── axiosClient.js
-│   ├── components/
-│   │   ├── Navbar.jsx
-│   │   └── ProtectedRoute.jsx
-│   ├── context/
-│   │   └── AuthContext.jsx
-│   ├── pages/
-│   │   ├── AdminDashboard.jsx
-│   │   ├── AuthPortal.jsx
-│   │   ├── Home.jsx
-│   │   ├── StudentDashboard.jsx
-│   │   └── WardenDashboard.jsx
-│   ├── App.jsx
-│   ├── index.css
-│   └── main.jsx
-├── index.html
-├── package.json
-└── vite.config.js
+### Prerequisites
+- **Node.js** (v18+ recommended)
+- **Spring Boot Backend** running on `http://localhost:8085`
+- **MySQL (`hostel-db`)** running via XAMPP / MySQL Server
+
+### Installation & Setup
+
+1. **Navigate to the frontend directory:**
+   ```bash
+   cd D:\project\hostel-frontend
